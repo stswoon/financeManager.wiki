@@ -13,7 +13,8 @@
 1. User can set operation type (plus/minus), value of money, modification date, description.
 1. User can filter and sort operations
 1. User can change locale.
-1. User work offline.
+1. User can work offline.
+1. User can view chart of money changes per period (day, week, month, year)
 
 ## Definition
 * Finance project - enitity which contains all money operations.
