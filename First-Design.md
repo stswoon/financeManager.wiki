@@ -9,6 +9,7 @@
 
 # Rest API
 [Rest API swagger yaml](https://raw.githubusercontent.com/stswoon/financeManager/master/docs/diagrams/swagger.yaml)
+
 [Rest API swagger view](https://app.swaggerhub.com/apis/stswoon/financeProject/1.0.0)
 ![Rest API swagger](https://raw.githubusercontent.com/stswoon/financeManager/master/docs/diagrams/swagger.png)
 
