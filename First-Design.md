@@ -8,6 +8,7 @@ In future ELK, Zipkin, Monitoring, Config
 
 # Backend class diagram
 ![Backend class diagram](https://raw.githubusercontent.com/stswoon/financeManager/master/docs/diagrams/Backend%20Diagram.png)
+![Backend autorization diagram](https://raw.githubusercontent.com/stswoon/financeManager/master/docs/diagrams/Authorization.png)
 
 # Rest API
 [Rest API swagger yaml](https://raw.githubusercontent.com/stswoon/financeManager/master/docs/diagrams/swagger.yaml)
@@ -19,4 +20,3 @@ In future ELK, Zipkin, Monitoring, Config
 # Frontent markup
 [Frontent markup json](https://raw.githubusercontent.com/stswoon/financeManager/master/docs/diagrams/markup.json)
 ![Frontent markup](https://raw.githubusercontent.com/stswoon/financeManager/master/docs/diagrams/markup.png)
-https://webdemo.balsamiq.com/
