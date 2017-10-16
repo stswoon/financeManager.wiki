@@ -5,10 +5,11 @@
 1. :white_check_mark: requirements
 1. :white_check_mark: design
 1. :white_check_mark: deploy in cloud platform
+1. :white_check_mark: maven plugin
+1. :white_check_mark: junit
+1. :white_check_mark: @notnull
+1. :white_check_mark: authorization (aspectj)
 1. frontend
-1. junit
-1. @notnull
-1. authorization (post bean)
 1. redux
 1. js tests
 1. screenshot tests
@@ -27,8 +28,14 @@
 1. rest template for user
 1. tab navigation
 1. animation
-1. blind themes
+1. localization
+
 1. ci
 1. uptime
 1. test coverages, etc.
+
+In future
+1. blind themes
+1. android
+1. notifications via ws
 
