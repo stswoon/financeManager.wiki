@@ -10,7 +10,7 @@
 1. :white_check_mark: @notnull
 1. :white_check_mark: authorization (aspectj)
 1. frontend
-1. redux
+1. :white_check_mark: redux
 1. js tests
 1. screenshot tests
 1. jslint
@@ -18,18 +18,17 @@
 1. websocket
 1. service worker
 1. webworker
-1. login popup
-1. highcharts
+1. :white_check_mark: login popup
+1. :white_check_mark: highcharts
 1. server render
 1. client caches
 1. client secret to node
 1. client to server logs
 1. code splitting
-1. rest template for user
-1. tab navigation
-1. animation
+1. :white_check_mark: rest template for user
+1. :white_check_mark: tab navigation
+1. :white_check_mark: animation
 1. localization
-
 1. ci
 1. uptime
 1. test coverages, etc.
@@ -38,4 +37,7 @@ In future
 1. blind themes
 1. android
 1. notifications via ws
+1. server paging
+1. todo
+1. mouseless (focusable link, td, etc)
 
