@@ -28,6 +28,7 @@
 1. :white_check_mark: animation
 1. localization
 1. ci, uptime, etc.
+1. json server
 
 In future
 1. blind themes
