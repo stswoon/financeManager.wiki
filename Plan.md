@@ -13,16 +13,15 @@
 1. :white_check_mark: redux
 1. :white_check_mark: js tests
 1. :white_check_mark: screenshot tests
-1. jslint
-1. tree shaking
+1. :white_check_mark: jslint
+1. :white_check_mark: tree shaking
 1. service worker
 1. :white_check_mark: login popup
 1. :white_check_mark: highcharts
-1. server render
+1. :white_check_mark: server render
 1. :white_check_mark: client caches
-1. client secret to node
+1. :white_check_mark: client secret to node
 1. client to server logs
-1. code splitting
 1. :white_check_mark: rest template for user
 1. :white_check_mark: tab navigation
 1. :white_check_mark: animation
@@ -32,7 +31,7 @@
 
 In future
 1. blind themes
-1. android
+1. android native client
 1. notifications via ws
 1. server paging
 1. todo
@@ -41,5 +40,6 @@ In future
 1. webworker
 1. js polifils
 1. css normalizers
+1. async code splitting
 
 
