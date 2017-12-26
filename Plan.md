@@ -15,31 +15,30 @@
 1. :white_check_mark: screenshot tests
 1. :white_check_mark: jslint
 1. :white_check_mark: tree shaking
-1. service worker
+1. :white_check_mark: service worker
 1. :white_check_mark: login popup
 1. :white_check_mark: highcharts
 1. :white_check_mark: server render
 1. :white_check_mark: client caches
 1. :white_check_mark: client secret to node
-1. client to server logs
+1. :white_check_mark: client to server logs
 1. :white_check_mark: rest template for user
 1. :white_check_mark: tab navigation
 1. :white_check_mark: animation
 1. localization
-1. ci, uptime, etc.
-1. json server
+1. :white_check_mark: ci, uptime, etc.
+1. :white_check_mark: json server
+1. :white_check_mark: js polifils
 
 In future
 1. blind themes
 1. android native client
-1. notifications via ws
+1. notifications via **websocket**
 1. server paging
 1. todo
 1. mouseless (focusable link, td, etc)
-1. websocket
 1. webworker
-1. js polifils
 1. css normalizers
-1. async code splitting
+1. **async code splitting**
 
 
